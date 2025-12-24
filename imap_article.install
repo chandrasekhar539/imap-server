@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * Implements hook_enable().
+ * Initialize defaults the first time the module is enabled.
+ */
+function imap_article_enable() {
+  // Default secret used to build reply tokens (change in UI).
+  variable_set('imap_article_secret', 'change_me');
+
+  // Default Reply-To address.
+  variable_set('imap_article_reply_to', 'philipsimap@gmail.com');
+
+  // Gmail IMAP defaults (can be edited in the settings form).
+  variable_set('imap_article_imap_mailbox', '{imap.gmail.com:993/imap/ssl}INBOX');
+  variable_set('imap_article_imap_username', 'philipsimap@gmail.com');
+  variable_set('imap_article_imap_password', '');
+}
+

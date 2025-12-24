@@ -1,0 +1,6 @@
+me = IMAP Article
+description = Send email on Article create with token in body; process replies from Gmail IMAP on cron.
+core = 7.x
+package = Custom
+configure = admin/config/system/imap-article
+
